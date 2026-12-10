@@ -1,0 +1,3 @@
+# Rahasia lokal — jangan pernah commit file-file ini
+.env
+.mcp.json
